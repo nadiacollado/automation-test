@@ -1,9 +1,11 @@
 import 'dart:io';
+import 'dart:math';
 
 import 'package:args/args.dart';
 
 import '../utils/general_utils.dart';
 import '../utils/terminal_utils.dart';
+import 'firebase_cli.dart';
 import 'folder_mover.dart';
 import 'github_cli.dart';
 import 'github_cli_api.dart';
@@ -13,12 +15,12 @@ void main(List<String> args) async {
   exitCode = 0;
   final TermUtils term = TermUtils();
   final ArgParser argParser = ArgParser()..addOption('app-name', abbr: 'n');
-
   final ArgResults argResults = argParser.parse(args);
+  final GithubCli githubCli = GithubCli();
+  final FirebaseCli firebaseCli = FirebaseCli();
 
   _setupIntroduction(term);
 
-  final GithubCli githubCli = GithubCli();
   await githubCli.confirmGitHubUser();
   await githubCli.confirmOrganization();
 
@@ -37,6 +39,8 @@ void main(List<String> args) async {
   if (await githubCli.doesRepositoryExist(Repo.backEnd)) {
     term.exitWithError('Backend repository name already exists.');
   }
+
+  await firebaseCli.setupFirebaseProjects(githubCli.repoName, term);
 
   final StringReplacer replacer = StringReplacer();
   await replacer.updateAppName(appName);
@@ -69,15 +73,17 @@ void _setupIntroduction(TermUtils term) {
     FontCodes.green,
     'Welcome to the Flutter Starter Kit setup script!',
   );
+  term.tNewLine();
 
   term.tPrint(
     FontCodes.normal,
     'This script will help you setup your new Flutter project with the Flutter Starter Kit template.',
   );
+  term.tNewLine();
 
   term.tPrint(
     FontCodes.normal,
-    'You must have the Github CLI installed to use this script.',
+    'You must have the Github CLI and the Firebase CLI installed to use this script.',
   );
 
   term.tNewLine();

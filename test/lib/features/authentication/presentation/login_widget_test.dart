@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_starter_kit/core/common_widgets/common_text_form_field.dart';
-import 'package:flutter_starter_kit/features/authentication/presentation/login_screen/login_widget.dart';
+import 'package:automation_test/core/common_widgets/common_text_form_field.dart';
+import 'package:automation_test/features/authentication/presentation/login_screen/login_widget.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
 

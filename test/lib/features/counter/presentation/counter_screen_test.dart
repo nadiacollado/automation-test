@@ -6,7 +6,7 @@
 // tree, read text, and verify that the values of widget properties are correct.
 
 import 'package:flutter/material.dart';
-import 'package:flutter_starter_kit/features/counter/presentation/counter_screen.dart';
+import 'package:automation_test/features/counter/presentation/counter_screen.dart';
 import 'package:flutter_test/flutter_test.dart';
 import '../../../../utils/localized_pump.dart';
 

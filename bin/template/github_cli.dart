@@ -172,7 +172,7 @@ class GithubCli {
       if (e.exitCode != 0) {
         _termUtils.tPrint(
           FontCodes.green,
-          'Repository "$repoFullName" does not exist.',
+          'Repository "$repoFullName" does not exist. Proceeding with setup.',
         );
         return false;
       }

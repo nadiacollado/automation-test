@@ -1,5 +1,5 @@
 import 'package:flutter/widgets.dart';
-import 'package:flutter_starter_kit/widgets.dart'
+import 'package:automation_test/widgets.dart'
     show CounterStepper, CounterStepperDirection;
 import 'package:widgetbook/widgetbook.dart';
 import 'package:widgetbook_annotation/widgetbook_annotation.dart' as widgetbook;

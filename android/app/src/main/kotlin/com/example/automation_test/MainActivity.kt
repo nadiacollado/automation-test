@@ -1,4 +1,4 @@
-package com.example.flutter_starter_kit
+package com.example.automation_test
 
 import io.flutter.embedding.android.FlutterActivity
 

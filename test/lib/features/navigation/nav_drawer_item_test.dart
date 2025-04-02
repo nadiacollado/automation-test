@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_starter_kit/features/navigation/presentation/nav_drawer_item.dart';
+import 'package:automation_test/features/navigation/presentation/nav_drawer_item.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import '../../../utils/localized_pump.dart';

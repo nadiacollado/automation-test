@@ -1,9 +1,9 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_starter_kit/features/authentication/application/auth_state_notifier.dart';
-import 'package:flutter_starter_kit/features/authentication/data/firebase_auth_repository.dart';
-import 'package:flutter_starter_kit/features/authentication/domain/auth_state.dart';
-import 'package:flutter_starter_kit/features/authentication/domain/auth_status.dart';
+import 'package:automation_test/features/authentication/application/auth_state_notifier.dart';
+import 'package:automation_test/features/authentication/data/firebase_auth_repository.dart';
+import 'package:automation_test/features/authentication/domain/auth_state.dart';
+import 'package:automation_test/features/authentication/domain/auth_status.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
 

@@ -169,18 +169,12 @@ class TermUtils {
     }
 
     // WASD
-    if (key.char == 'w' ||
-        key.char == 'W' ||
-        key.char == 'a' ||
-        key.char == 'A') {
+    if (key.char == 'w' || key.char == 'W' || key.char == 'a' || key.char == 'A') {
       return true;
     }
 
     // Vim controls
-    if (key.char == 'k' ||
-        key.char == 'K' ||
-        key.char == 'h' ||
-        key.char == 'H') {
+    if (key.char == 'k' || key.char == 'K' || key.char == 'h' || key.char == 'H') {
       return true;
     }
 
@@ -195,18 +189,12 @@ class TermUtils {
     }
 
     // WASD
-    if (key.char == 's' ||
-        key.char == 'S' ||
-        key.char == 'd' ||
-        key.char == 'D') {
+    if (key.char == 's' || key.char == 'S' || key.char == 'd' || key.char == 'D') {
       return true;
     }
 
     // Vim controls
-    if (key.char == 'j' ||
-        key.char == 'J' ||
-        key.char == 'l' ||
-        key.char == 'L') {
+    if (key.char == 'j' || key.char == 'J' || key.char == 'l' || key.char == 'L') {
       return true;
     }
 
